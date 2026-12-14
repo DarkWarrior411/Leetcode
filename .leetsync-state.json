@@ -1,0 +1,28 @@
+{
+  "easy_count": 1,
+  "hard_count": 0,
+  "language_counts": {
+    "python": 1
+  },
+  "last_synced": "2026-12-14T18:34:34Z",
+  "medium_count": 0,
+  "pending_commit_hash": "",
+  "pending_push": false,
+  "pending_since": "",
+  "problems": {
+    "1": {
+      "difficulty": "Easy",
+      "folder_name": "0001-two-sum",
+      "languages": [
+        "python"
+      ],
+      "last_synced": "2026-12-14T18:34:34Z",
+      "notes": "",
+      "problem_number": 1,
+      "problem_slug": "two-sum",
+      "problem_title": "Two Sum"
+    }
+  },
+  "schema_version": 1,
+  "total_solved": 1
+}
